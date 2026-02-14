@@ -1,0 +1,1 @@
+curl -X POST "http://localhost:8000/tts"  -H "Content-Type: application/json"  -o result.wav  -d "{\"text\":\"Với tỷ lệ tử vong cao và nguy cơ bùng phát thành dịch lớn, bệnh do virus Nipah được xếp vào nhóm A – nhóm bệnh truyền nhiễm đặc biệt nguy hiểm.\"}"
